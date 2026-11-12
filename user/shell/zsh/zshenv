@@ -28,7 +28,6 @@ export LESSHISTFILE="$XDG_STATE_HOME/less/history"
 
 # Explicit Windows paths I want available in WSL
 path=(
-  /mnt/c/yank
   /mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0
   /mnt/c/WINDOWS/System32
   "/mnt/c/Program Files/Microsoft VS Code/bin"

@@ -13,7 +13,8 @@ sudo apt-get install -y \
 	zoxide \
 	tree \
   unzip \
-  btop
+  btop \
+  wl-clipboard
 
 sudo apt-get install -y \
 	lazygit

@@ -41,17 +41,4 @@ opt.colorcolumn = "120"
 vim.g.have_nerd_font = true
 opt.clipboard:append("unnamedplus")
 
-vim.g.clipboard = {
-    name = "win32yank-wsl",
-    copy = {
-    	["+"] = "win32yank.exe -i --crlf",
-	["*"] = "win32yank.exe -i --crlf"
-    },
-    paste = {
-    	["+"] = "win32yank.exe -o --lf",
-	["*"] = "win32yank.exe -o --lf"
-    },
-    cache_enabled = 0,
-}
-
 opt.laststatus = 3
