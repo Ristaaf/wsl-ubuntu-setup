@@ -24,10 +24,25 @@ alias la='eza -la --icons --group-directories-first -hH'
 
 alias gs='git status'
 
-alias chrome="google-chrome \
-  --enable-features=UseOzonePlatform \
-  --ozone-platform=wayland \
-  >/dev/null 2>&1 & disown"
+# gg: markdown preview (go-grip) that stops itself once the browser tab is
+# closed. The page holds a live-reload connection to the server; when no
+# connection has been seen for a few seconds, the server is stopped.
+gg() {
+  go-grip "$@" &!
+  local pid=$! seen=0 idle=0
+  {
+    while kill -0 $pid 2>/dev/null; do
+      sleep 1
+      if ss -Htnp state established 2>/dev/null | grep -q "pid=$pid,"; then
+        seen=1 idle=0
+      elif (( seen && ++idle >= 3 )); then
+        break
+      fi
+    done
+  } always {
+    kill $pid 2>/dev/null
+  }
+}
 
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"

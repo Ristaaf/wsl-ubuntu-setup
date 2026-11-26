@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Chrome (WSL2 flags)
+Comment=Google Chrome via the ~/.local/bin/chrome wrapper
+Exec=chrome %U
+Terminal=false
+NoDisplay=true
+Categories=Network;WebBrowser;
+MimeType=text/html;x-scheme-handler/http;x-scheme-handler/https;

@@ -1,0 +1,8 @@
+#!/bin/sh
+# Google Chrome with the flags it needs to render correctly under WSL2 (WSLg).
+# Detached and silent, so it can be used as a command and as the xdg-open
+# default browser (see chrome.desktop).
+setsid google-chrome \
+  --enable-features=UseOzonePlatform \
+  --ozone-platform=wayland \
+  "$@" >/dev/null 2>&1 &

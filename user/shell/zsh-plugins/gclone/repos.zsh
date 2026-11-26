@@ -8,4 +8,8 @@ GCLONE_REPOS=(
   pocs git@bitbucket.org:ifs-pd/kairos-pocs.git
   apps git@bitbucket.org:ifs-pd/ifs-applications.git
   hx git@bitbucket.org:ifs-pd/ifs-ux-helixwebcomponents.git
+  template git@ssh.bitbucket.org:ifs-pd/kairos-component-template.git
+  kairos-common git@ssh.bitbucket.org:ifs-pd/kairos-component-common.git
+  ds git@ssh.bitbucket.org:ifs-pd/helix-design-tokens.git
+  nav git@ssh.bitbucket.org:ifs-pd/navigation.git
 )
